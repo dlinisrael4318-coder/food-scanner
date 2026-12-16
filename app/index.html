@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Сканер еды</title>
+<meta name="theme-color" content="#12372a">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
+<style>
+:root{color-scheme:light dark;--deep:#12372a;--bg:light-dark(#fff,#0d1f18);--ink:light-dark(#14231c,#eef5ef);--soft:light-dark(#eef2ea,#1a3228);--mute:light-dark(#52625a,#a9bcb1);--v:#12372a;--vi:#fff}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;display:flex;flex-direction:column;background:var(--deep);color:var(--ink);font:16px/1.45 Rubik,"Segoe UI",system-ui,sans-serif;overflow:hidden}
+button,select{font:inherit;min-height:44px;border:0;border-radius:12px;cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid #ffd23f;outline-offset:2px}
+#stage{position:relative;flex:1;background:var(--deep);overflow:hidden}
+#stage video,#stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#stage img{object-fit:contain}
+#top{position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;gap:8px;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;z-index:2}
+#top select,#top button,#tools button{background:#0b1f17cc;color:#fff;padding:0 14px}
+#top select{max-width:60%}option{color:#111;background:#fff}
+#tools{position:absolute;inset:auto 0 0;display:flex;justify-content:center;flex-wrap:wrap;gap:8px;padding:12px 16px;z-index:2}
+#frame{position:absolute;left:50%;top:50%;width:min(62vmin,62%);max-height:62%;aspect-ratio:1;translate:-50% -50%;pointer-events:none;--c:#fff;background:linear-gradient(var(--c) 0 0) 0 0/28px 4px,linear-gradient(var(--c) 0 0) 0 0/4px 28px,linear-gradient(var(--c) 0 0) 100% 0/28px 4px,linear-gradient(var(--c) 0 0) 100% 0/4px 28px,linear-gradient(var(--c) 0 0) 0 100%/28px 4px,linear-gradient(var(--c) 0 0) 0 100%/4px 28px,linear-gradient(var(--c) 0 0) 100% 100%/28px 4px,linear-gradient(var(--c) 0 0) 100% 100%/4px 28px;background-repeat:no-repeat;filter:drop-shadow(0 0 3px #0008)}
+#art{position:absolute;inset:0;margin:auto;width:min(44vmin,50%);height:50%}
+#sheet{flex:none;height:50%;display:flex;flex-direction:column;background:var(--bg);overflow:hidden}
+#bar{height:5px;background:var(--soft);flex:none}#bar i{display:block;height:100%;width:0;background:#ffd23f}
+#head{display:flex;align-items:center;gap:16px;background:var(--v);color:var(--vi);padding:14px 20px;flex:none;transition:background .25s}
+#score{font-size:56px;line-height:1;font-weight:700;font-variant-numeric:tabular-nums;direction:ltr}#score small{font-size:18px;font-weight:500}
+h1{font-size:24px;line-height:1.15;margin:0;font-weight:600;overflow-wrap:anywhere}#head p{margin:3px 0 0}
+#body{overflow:auto;flex:1;padding:16px 20px calc(20px + env(safe-area-inset-bottom));overscroll-behavior:contain}
+h2{font-size:15px;font-weight:600;margin:18px 0 6px;color:var(--mute)}
+#body p{margin:0;max-width:62ch}ul{margin:0;padding:0;list-style:none}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:14px 24px}.cols h2{margin-top:0}
+.cols li{display:flex;gap:8px;padding:2px 0}.cols li::before{content:"+";font-weight:700;color:light-dark(#1d7a3a,#7fdc93)}.cols .b li::before{content:"–";color:light-dark(#b3261e,#ff9d8f)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{background:var(--soft);padding:0 14px;display:flex;align-items:center;gap:8px}.chips b{font-variant-numeric:tabular-nums}
+.note{background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:18px}.note b{display:block;font-weight:600}.note.err{margin:0 0 14px}
+.big{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 16px}.big button{background:#17693a;color:#fff;padding:0 20px;min-height:52px;font-weight:600}.big button+button{background:var(--soft);color:var(--ink)}
+dialog{border:0;border-radius:18px;background:var(--bg);color:var(--ink);max-width:min(560px,calc(100vw - 32px));padding:22px}dialog::backdrop{background:#000a}dialog h2{font-size:20px;color:inherit;margin:0 0 10px}dialog p{margin:0 0 14px}dialog button{background:#17693a;color:#fff;padding:0 20px}
+@media(min-width:800px),(orientation:landscape) and (max-height:500px){body{flex-direction:row}#sheet{height:100%;width:min(440px,46%)}#head{padding:24px}#score{font-size:72px}#body{padding-inline:24px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<main id="stage">
+ <div id="top"><select id="lang"></select><button id="aboutBtn" type="button"></button></div>
+ <svg id="art" viewBox="0 0 200 220" aria-hidden="true"><ellipse cx="104" cy="205" rx="66" ry="9" fill="#0b261c"/><path d="M100 8c28 0 36 30 45 58 8 24 23 40 23 68a68 66 0 0 1-136 0c0-28 15-44 23-68 9-28 17-58 45-58Z" fill="#2f7d3b"/><path d="M100 18c22 0 30 28 38 52 8 24 20 38 20 63a58 56 0 0 1-116 0c0-25 12-39 20-63 8-24 16-52 38-52Z" fill="#a8cf5a"/><path d="M100 28c17 0 24 25 31 47 8 23 17 35 17 57a48 46 0 0 1-96 0c0-22 9-34 17-57 7-22 14-47 31-47Z" fill="#eef0a4"/><circle cx="100" cy="134" r="31" fill="#7a4526"/><ellipse cx="90" cy="122" rx="9" ry="7" fill="#a9683f"/></svg>
+ <video id="video" playsinline muted hidden></video><img id="pic" alt="" hidden>
+ <div id="frame"></div>
+ <div id="tools" hidden><button id="freeze" type="button"></button><button id="photo2" type="button"></button></div>
+</main>
+<section id="sheet">
+ <div id="head"><div id="score" hidden></div><div aria-live="polite"><h1 id="name"></h1><p id="verdict"></p></div></div>
+ <div id="bar"><i></i></div>
+ <div id="body"></div>
+</section>
+<input id="file" type="file" accept="image/*" hidden>
+<dialog id="about"><h2></h2><p></p><p></p><button type="button"></button></dialog>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>

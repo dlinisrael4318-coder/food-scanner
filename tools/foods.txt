@@ -1,0 +1,152 @@
+# id | score 1-10 | en | ru | good | bad | tip | guideline note | swap ids
+egg_fried|9|Fried eggs|Яичница|protein,vitamins,goodfat||egg||
+egg_boiled|10|Boiled eggs|Варёные яйца|protein,vitamins,goodfat||egg||
+omelette|9|Omelette|Омлет|protein,vitamins,lowcarb||egg||
+steak|9|Beef steak|Говяжий стейк|protein,minerals,lowcarb||meat|redmeat|
+ground_beef|8|Minced beef|Говяжий фарш|protein,minerals,lowcarb||meat|redmeat|
+lamb|9|Lamb chops|Баранина|protein,minerals,goodfat||meat|redmeat|
+pork|7|Pork chops|Свинина|protein,lowcarb||meat|redmeat|
+kebab|8|Grilled meat skewers|Шашлык|protein,lowcarb||meat|redmeat|
+liver|9|Liver|Печень|protein,vitamins,minerals||meat||
+chicken_roast|8|Roast chicken|Запечённая курица|protein,lowcarb||poultry||
+chicken_breast|8|Chicken breast|Куриная грудка|protein,lowcarb||poultry||
+chicken_wings|6|Chicken wings|Куриные крылышки|protein|seedoil|poultry||chicken_roast
+salmon|10|Salmon|Лосось|protein,omega3,vitamins||fish||
+sardines|10|Sardines|Сардины|protein,omega3,minerals||fish||
+fish_grilled|9|Grilled fish|Рыба на гриле|protein,omega3||fish||
+tuna|8|Tuna|Тунец|protein,omega3||fish||
+shrimp|8|Shrimp|Креветки|protein,minerals,lowcarb||fish||
+oysters|9|Oysters|Устрицы|protein,minerals,omega3||fish||
+mussels|9|Mussels|Мидии|protein,minerals,omega3||fish||
+caviar|9|Red caviar|Красная икра|protein,omega3,vitamins||fish||
+bacon|6|Bacon|Бекон|protein,lowcarb|nitrites,processed|label|satfat|egg_fried,pork
+sausage|4|Sausages|Сосиски|protein|nitrites,processed,additives|label||chicken_roast,steak
+salami|5|Salami|Колбаса салями|protein,lowcarb|nitrites,processed|label||cheese,egg_boiled
+ham|5|Ham|Ветчина|protein|nitrites,processed|label||chicken_breast,egg_boiled
+cheese|8|Hard cheese|Твёрдый сыр|protein,k2,minerals||dairy|satfat|
+cheese_blue|8|Blue cheese|Сыр с плесенью|k2,ferment,minerals||dairy|satfat|
+feta|8|Feta cheese|Брынза, фета|protein,minerals,lowcarb||dairy|satfat|
+mozzarella|8|Mozzarella|Моцарелла|protein,minerals,lowcarb||dairy|satfat|
+cottage_cheese|7|Cottage cheese|Творог|protein,minerals||dairy||
+yogurt|7|Plain yogurt|Натуральный йогурт|protein,ferment,minerals||dairy||
+milk|5|Glass of milk|Молоко|protein,minerals|sugar|dairy|dairy|yogurt
+butter|8|Butter|Сливочное масло|k2,goodfat,lowcarb||dairy|satfat|
+sour_cream|7|Sour cream|Сметана|goodfat,ferment,lowcarb||dairy|satfat|
+olive_oil|9|Olive oil|Оливковое масло|goodfat,antiox,lowcarb||oil||
+sunflower_oil|2|Bottle of vegetable oil|Подсолнечное масло||seedoil,processed|swap|seedoil|olive_oil,butter
+mayonnaise|3|Mayonnaise|Майонез||seedoil,additives|label||olive_oil,sour_cream
+ketchup|3|Ketchup|Кетчуп||sugar,additives|label||tomato
+avocado|10|Avocado|Авокадо|goodfat,potassium,fiber||veg||
+guacamole|9|Guacamole|Гуакамоле|goodfat,potassium,fiber||veg||
+olives|9|Olives|Оливки|goodfat,antiox,lowcarb||veg||
+broccoli|10|Broccoli|Брокколи|fiber,vitamins,antiox||veg||
+cauliflower|9|Cauliflower|Цветная капуста|fiber,vitamins,lowcarb||veg||
+cabbage|9|Cabbage|Капуста|fiber,vitamins,lowcarb||veg||
+sauerkraut|10|Sauerkraut|Квашеная капуста|ferment,vitamins,fiber||veg||
+brussels|10|Brussels sprouts|Брюссельская капуста|fiber,vitamins,antiox||veg||
+kale|10|Kale|Кейл|vitamins,potassium,antiox||veg||
+spinach|9|Spinach|Шпинат|vitamins,potassium,minerals||veg||
+lettuce|9|Lettuce|Салат-латук|vitamins,water,lowcarb||veg||
+salad|10|Green salad|Овощной салат|fiber,vitamins,potassium||salad||
+greek_salad|10|Greek salad|Греческий салат|fiber,vitamins,goodfat||salad||
+caesar|6|Caesar salad|Салат «Цезарь»|protein,vitamins|seedoil,starch|salad||greek_salad
+asparagus|10|Asparagus|Спаржа|fiber,vitamins,lowcarb||veg||
+cucumber|9|Cucumber|Огурцы|water,vitamins,lowcarb||veg||
+tomato|8|Tomatoes|Помидоры|antiox,vitamins,potassium||veg||
+bell_pepper|9|Bell peppers|Сладкий перец|vitamins,antiox,fiber||veg||
+zucchini|9|Zucchini|Кабачки|water,potassium,lowcarb||veg||
+eggplant|8|Eggplant|Баклажаны|fiber,antiox,lowcarb||veg||
+carrot|7|Carrots|Морковь|vitamins,fiber|sugar|veg|fruit|
+beet|7|Beetroot|Свёкла|antiox,potassium|sugar|veg|fruit|
+onion|8|Onions|Лук|antiox,fiber||veg||
+garlic|9|Garlic|Чеснок|antiox,minerals||veg||
+mushrooms|9|Mushrooms|Грибы|minerals,fiber,lowcarb||veg||
+radish|9|Radishes|Редис|vitamins,water,lowcarb||veg||
+pumpkin|7|Pumpkin|Тыква|vitamins,fiber|starch|veg|starchveg|
+corn|3|Corn on the cob|Кукуруза|fiber|starch,sugar|swap|starchveg|broccoli,cauliflower
+potato|4|Boiled potatoes|Варёный картофель|potassium|starch|portion|starchveg|cauliflower
+mashed_potato|4|Mashed potatoes|Картофельное пюре|potassium|starch|portion|starchveg|cauliflower
+sweet_potato|5|Sweet potato|Батат|vitamins,fiber|starch|portion|starchveg|pumpkin
+fries|1|French fries|Картофель фри||starch,seedoil,processed|swap||zucchini,cauliflower
+chips|1|Potato chips|Чипсы||starch,seedoil,additives|swap||nuts,olives
+nuts|8|Walnuts|Грецкие орехи|omega3,goodfat,minerals||nuts||
+almonds|8|Almonds|Миндаль|goodfat,fiber,minerals||nuts||
+cashews|6|Cashews|Кешью|goodfat,minerals|starch|nuts||nuts
+peanuts|5|Peanuts|Арахис|protein,goodfat|additives|nuts||nuts,almonds
+seeds|8|Pumpkin seeds|Тыквенные семечки|minerals,protein,goodfat||nuts||
+peanut_butter|5|Peanut butter|Арахисовая паста|protein,goodfat|sugar,additives|label||almonds
+hummus|6|Hummus|Хумус|fiber,protein|starch|label|legumes|guacamole
+beans|5|Beans|Фасоль|fiber,protein|starch|portion|legumes|broccoli
+lentils|5|Lentils|Чечевица|fiber,protein|starch|portion|legumes|broccoli
+chickpeas|5|Chickpeas|Нут|fiber,protein|starch|portion|legumes|broccoli
+falafel|4|Falafel|Фалафель|fiber,protein|starch,seedoil|swap|legumes|kebab,hummus
+tofu|5|Tofu|Тофу|protein,lowcarb|processed|label|legumes|egg_boiled
+strawberry|8|Strawberries|Клубника|vitamins,antiox,fiber||fruit||
+blueberry|8|Blueberries|Черника, голубика|antiox,fiber,vitamins||fruit||
+raspberry|8|Raspberries|Малина|fiber,antiox,vitamins||fruit||
+lemon|9|Lemons|Лимоны|vitamins,antiox,lowcarb||fruit||
+apple|6|Apples|Яблоки|fiber,vitamins|fructose|fruit|fruit|blueberry
+banana|4|Bananas|Бананы|potassium,fiber|fructose,starch|fruit|fruit|strawberry,avocado
+orange|5|Oranges|Апельсины|vitamins,fiber|fructose|fruit|fruit|lemon,strawberry
+grapes|3|Grapes|Виноград|antiox|fructose|fruit|fruit|blueberry,raspberry
+mango|4|Mango|Манго|vitamins,fiber|fructose|fruit|fruit|raspberry
+pineapple|4|Pineapple|Ананас|vitamins|fructose|fruit|fruit|strawberry
+watermelon|5|Watermelon|Арбуз|water,antiox|fructose|fruit|fruit|strawberry
+pear|5|Pears|Груши|fiber|fructose|fruit|fruit|raspberry
+peach|5|Peaches|Персики|vitamins,fiber|fructose|fruit|fruit|strawberry
+kiwi|6|Kiwi|Киви|vitamins,fiber|fructose|fruit|fruit|strawberry
+pomegranate|6|Pomegranate|Гранат|antiox,fiber|fructose|fruit|fruit|raspberry
+dates|3|Dates|Финики|minerals,fiber|fructose,sugar|portion|fruit|blueberry
+white_bread|2|White bread|Белый хлеб||starch,gluten,additives|swap||egg_boiled,lettuce
+dark_bread|4|Wholegrain bread|Цельнозерновой хлеб|fiber|starch,gluten|label|grains|lettuce
+pita|2|Pita bread|Пита, лаваш||starch,gluten|swap||lettuce
+croissant|2|Croissant|Круассан||starch,gluten,sugar|swap||omelette
+bagel|2|Bagel|Бублик, бейгл||starch,gluten|swap||omelette
+rice|3|White rice|Белый рис||starch|portion|grains|cauliflower
+fried_rice|3|Fried rice|Жареный рис|protein|starch,seedoil|swap||cauliflower,shrimp
+buckwheat|5|Buckwheat porridge|Гречка|fiber,minerals|starch|portion|grains|broccoli
+oatmeal|4|Oatmeal|Овсянка|fiber|starch|portion|grains|omelette,yogurt
+cereal|1|Breakfast cereal|Сухие завтраки||sugar,starch,additives|swap||egg_fried,yogurt
+pasta|2|Pasta|Макароны||starch,gluten|swap|grains|zucchini
+bolognese|3|Spaghetti bolognese|Спагетти болоньезе|protein|starch,gluten|swap||zucchini,ground_beef
+noodles|1|Instant noodles|Лапша быстрого приготовления||starch,seedoil,additives|swap||soup
+ramen|4|Ramen|Рамен|protein,minerals|starch,gluten|swap||soup
+pizza|2|Pizza|Пицца|protein|starch,gluten,processed|swap||omelette,greek_salad
+burger|3|Hamburger|Гамбургер|protein|starch,seedoil,processed|bun||steak,salad
+hotdog|2|Hot dog|Хот-дог||starch,nitrites,processed|swap||kebab
+sandwich|3|Sandwich|Сэндвич|protein|starch,gluten|bun||salad,egg_boiled
+shawarma|4|Shawarma wrap|Шаурма|protein|starch,seedoil|bun||kebab,salad
+taco|4|Tacos|Тако|protein|starch,seedoil|bun||kebab,guacamole
+nuggets|2|Chicken nuggets|Наггетсы|protein|starch,seedoil,additives|swap||chicken_roast
+fried_chicken|3|Fried chicken|Курица во фритюре|protein|seedoil,starch|swap||chicken_roast
+schnitzel|4|Schnitzel|Шницель в панировке|protein|starch,seedoil|swap||steak,pork
+sushi|5|Sushi|Суши|protein,omega3|starch,sugar|bun||salmon,avocado
+dumplings|3|Dumplings|Пельмени|protein|starch,gluten|label||ground_beef
+borscht|7|Borscht|Борщ|fiber,vitamins,antiox|starch|soup||
+soup|8|Meat and vegetable soup|Мясной суп с овощами|protein,minerals,vitamins||soup||
+broth|9|Bone broth|Костный бульон|protein,minerals,lowcarb||soup||
+pancakes|2|Pancakes|Блины, оладьи||starch,sugar,gluten|swap||omelette,yogurt
+waffles|1|Waffles|Вафли||starch,sugar,gluten|swap||omelette
+cake|1|Cake|Торт||sugar,starch,additives|swap||raspberry,dark_chocolate
+cheesecake|2|Cheesecake|Чизкейк|protein|sugar,starch|swap||cottage_cheese,raspberry
+donut|1|Donuts|Пончики||sugar,starch,seedoil|swap||blueberry,yogurt
+cookies|1|Cookies|Печенье||sugar,starch,seedoil|swap||nuts,dark_chocolate
+muffin|1|Muffin|Маффин||sugar,starch,seedoil|swap||blueberry,yogurt
+ice_cream|2|Ice cream|Мороженое||sugar,additives|swap||yogurt,raspberry
+dark_chocolate|6|Dark chocolate|Тёмный шоколад|antiox,minerals|sugar|choc||
+milk_chocolate|2|Milk chocolate bar|Молочный шоколад||sugar,additives|swap||dark_chocolate
+candy|1|Candies|Конфеты||sugar,additives|swap||strawberry,nuts
+honey|3|Honey|Мёд|antiox|sugar,fructose|portion||raspberry
+jam|2|Jam|Варенье, джем||sugar,fructose|swap||raspberry
+popcorn|3|Popcorn|Попкорн|fiber|starch,seedoil|label||almonds,seeds
+soda|1|Cola soda|Газировка||sugar,additives|swap||water,tea
+juice|2|Orange juice|Апельсиновый сок|vitamins|fructose,sugar|swap||orange,water
+energy_drink|1|Energy drink can|Энергетик||sugar,additives|swap||coffee,tea
+coffee|7|Black coffee|Чёрный кофе|antiox||drink||
+latte|5|Latte|Латте, капучино|antiox,protein|sugar|drink||coffee
+tea|8|Cup of tea|Чай|antiox,water||drink||
+water|10|Glass of water|Вода|water||water||
+beer|2|Beer|Пиво||alcohol,starch|swap||water
+wine|3|Wine|Вино|antiox|alcohol,sugar|swap||water
+smoothie|4|Fruit smoothie|Фруктовый смузи|vitamins|fructose,sugar|swap|fruit|blueberry,yogurt
+pickles|8|Pickled cucumbers|Солёные огурцы|ferment,lowcarb||pickle||

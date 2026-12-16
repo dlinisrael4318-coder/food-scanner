@@ -1,0 +1,6 @@
+node_modules/
+.claude/
+tools/*.onnx
+tools/imgs/
+tools/imgs2/
+tools/emb32.json

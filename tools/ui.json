@@ -1,0 +1,12 @@
+{"en":{
+"app":"Food scanner","point":"Point the camera at food","looking":"Looking…","start":"Start camera","photo":"Choose a photo","back":"Back to camera","freeze":"Freeze","resume":"Resume","lang":"Language","loading":"Loading recognition",
+"great":"Excellent choice","good":"Good food","ok":"In moderation","bad":"Better to limit","awful":"Better to avoid",
+"pros":"Good for you","cons":"Watch out","tip":"How to choose","swap":"Better instead","other":"Not it? Tap the right one","guide":"Official advice differs",
+"about":"About the score","aboutText":"The score from 1 to 10 follows a low-carb approach similar to the one Dr. Eric Berg promotes: less sugar, starch and seed oil, more vegetables, protein and natural fats. The app is not affiliated with him. Dr. Berg is a chiropractor, not a medical doctor, and some of his views differ from official dietary guidelines; the card says so where they do. The camera recognises the type of food, not its freshness, ingredients or allergens. This is not medical advice.","privacy":"Recognition runs on this device. Pictures are not sent anywhere.",
+"noCam":"The camera is not available. Allow access in the browser, or choose a photo.","noModel":"Recognition did not load. Check the connection and reload the page.","close":"Close"},
+"ru":{
+"app":"Сканер еды","point":"Наведите камеру на еду","looking":"Смотрю…","start":"Включить камеру","photo":"Выбрать фото","back":"Вернуться к камере","freeze":"Стоп-кадр","resume":"Продолжить","lang":"Язык","loading":"Загружаю распознавание",
+"great":"Отличный выбор","good":"Хорошая еда","ok":"В меру","bad":"Лучше ограничить","awful":"Лучше избегать",
+"pros":"Чем полезно","cons":"Что настораживает","tip":"Как выбирать","swap":"Лучше вместо этого","other":"Не то? Нажмите на верное","guide":"Официальный взгляд другой",
+"about":"Об оценке","aboutText":"Оценка от 1 до 10 следует низкоуглеводному подходу, похожему на тот, что продвигает доктор Эрик Берг: меньше сахара, крахмала и масел из семян, больше овощей, белка и натуральных жиров. Приложение с ним не связано. Берг — хиропрактик, а не врач, и часть его взглядов расходится с официальными рекомендациями по питанию; там, где это так, карточка об этом говорит. Камера узнаёт вид еды, но не свежесть, состав или аллергены. Это не медицинский совет.","privacy":"Распознавание идёт на этом устройстве. Снимки никуда не отправляются.",
+"noCam":"Камера недоступна. Разрешите доступ в браузере или выберите фото.","noModel":"Распознавание не загрузилось. Проверьте интернет и обновите страницу.","close":"Закрыть"}}
